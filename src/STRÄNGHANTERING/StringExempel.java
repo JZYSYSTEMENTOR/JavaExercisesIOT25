@@ -1,6 +1,8 @@
 package STRÄNGHANTERING;
 import java.util.Scanner;
 
+import METODER.Metod3;
+
 public class StringExempel {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
